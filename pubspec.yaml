@@ -1,0 +1,57 @@
+name: tikblock
+description: Quitok — app para reducir el uso de TikTok de forma empática y educativa.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.16.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI / Animaciones
+  cupertino_icons: ^1.0.8
+  flutter_animate: ^4.5.0
+  font_awesome_flutter: ^10.12.0
+
+  # Datos locales
+  hive_flutter: ^1.1.0
+
+  # Notificaciones + zona horaria (mantener estas versiones que ya comprobamos)
+  flutter_local_notifications: ^19.5.0
+  timezone: ^0.10.1
+  flutter_timezone: ^1.0.8
+
+  # Plugin nativo local (Family Controls iOS)
+  quitok_familycontrols:
+    path: quitok_familycontrols
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
+    - assets/images/
+
+# Iconos de app
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/images/quitok_icon.png
+  remove_alpha_ios: true
+
+  # Opcional Android (si compilas para Android)
+  adaptive_icon_background: "#5B2DA8"
+  adaptive_icon_foreground: assets/images/quitok_icon.png
+
+  macos:
+    generate: true
+    image_path: assets/images/quitok_icon.png
+
